@@ -18,5 +18,9 @@
     "url": "https://github.com/tahaamindev/TAHA/issues"
   },
   "homepage": "https://github.com/tahaamindev/TAHA#readme",
-  "dependencies": {}
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.0.0",
+    "mysql2": "^3.11.0"
+  }
 }
