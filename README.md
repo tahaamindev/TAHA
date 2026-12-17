@@ -1,6 +1,6 @@
 # M Taha Amin | Portfolio
 
-A responsive, static portfolio for M Taha Amin, a student, web developer and visual creator in Islamabad. Built with semantic HTML, CSS and vanilla JavaScript for GitHub Pages.
+A responsive, static portfolio for M Taha Amin, a student, web developer and visual creator in Islamabad. Built with semantic HTML, CSS and vanilla JavaScript and published at <https://www.tahaamin.org/>.
 
 ## Preview locally
 
@@ -47,7 +47,7 @@ No CV PDF was present in the supplied files. Add the real PDF (for example, `doc
 
 ### Social links and SEO
 
-Social links are in the contact section of `index.html`. Update them there if needed. Update the title, description and Open Graph/Twitter metadata in the `<head>` when the public-facing identity changes. After deployment, add an absolute canonical URL and absolute `og:url`/`og:image` values for the published site.
+Social links are in the contact section of `index.html`. Update them there if needed. Update the title, description and Open Graph/Twitter metadata in the `<head>` when the public-facing identity changes. The canonical URL and social-sharing URLs currently use `https://www.tahaamin.org/`.
 
 ## GitHub Pages deployment
 
@@ -57,10 +57,10 @@ Social links are in the contact section of `index.html`. Update them there if ne
 4. Select **Pages** in the sidebar.
 5. Under **Build and deployment**, choose **Deploy from a branch**.
 6. Select the branch containing the site (commonly `main`) and the `/ (root)` folder, then save.
-7. Wait for GitHub Pages to finish publishing. Use the URL shown in **Settings  Pages** to confirm the published site.
-8. Add the final URL as the canonical URL and use absolute URLs for the social-sharing metadata.
+7. Wait for GitHub Pages to finish publishing. Use the URL shown in **Settings > Pages** to confirm the published site.
+8. The published portfolio URL is <https://www.tahaamin.org/>; the canonical and social-sharing URLs in `index.html` use this address.
 
-For a project repository, the Pages URL is usually `https://<username>.github.io/<repository>/`. For a user site repository named `<username>.github.io`, the URL is usually `https://<username>.github.io/`. The final URL is not configured or claimed here because deployment has not been performed.
+For a project repository, the Pages URL is usually `https://<username>.github.io/<repository>/`. For a user site repository named `<username>.github.io`, the URL is usually `https://<username>.github.io/`. The custom-domain hostname for this portfolio is configured in `CNAME` as `www.tahaamin.org`.
 
 ## Verified project references and limitations
 

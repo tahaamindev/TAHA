@@ -1,7 +1,7 @@
 {
   "name": "taha",
   "version": "1.0.0",
-  "description": "A responsive, static portfolio for M Taha Amin, a student, web developer and visual creator in Islamabad. Built with semantic HTML, CSS and vanilla JavaScript for GitHub Pages.",
+  "description": "A responsive, static portfolio for M Taha Amin, a student, web developer and visual creator in Islamabad. Built with semantic HTML, CSS and vanilla JavaScript.",
   "main": "projects.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -18,9 +18,5 @@
     "url": "https://github.com/tahaamindev/TAHA/issues"
   },
   "homepage": "https://github.com/tahaamindev/TAHA#readme",
-  "dependencies": {
-    "next": "^14.0.0",
-    "react": "^18.0.0",
-    "mysql2": "^3.11.0"
-  }
+  "dependencies": {}
 }

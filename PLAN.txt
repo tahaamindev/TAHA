@@ -595,7 +595,7 @@ WhatsApp number:
 +92 325 558 1504
 
 For WhatsApp, use the international Pakistan number in the URL:
-https://wa.me/923255581504
+https://wa.me/923139427015
 
 The WhatsApp number is intended to be public, as requested.
 
