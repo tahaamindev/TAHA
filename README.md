@@ -23,7 +23,7 @@ index.html          Homepage, structured data and page metadata
 style.css           Design system, responsive layouts and motion
 script.js           Navigation, project dialogs, gallery lightbox and interactions
 projects.js         Project and gallery content
-favicon.svg         TA monogram favicon
+ciclone.svg         Site favicon
 apple-touch-icon.png Apple home-screen icon
 robots.txt          Crawler access rules and sitemap reference
 sitemap.xml         Canonical indexable URL list
