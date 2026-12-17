@@ -1,6 +1,6 @@
-# M Taha Amin | Portfolio
+# TAHA AMIN | Developer
 
-A responsive, static portfolio for M Taha Amin, a student, web developer and visual creator in Islamabad. Built with semantic HTML, CSS and vanilla JavaScript and published at <https://www.tahaamin.org/>.
+A responsive, static portfolio for Taha Amin, a developer and visual creator in Islamabad. Built with semantic HTML, CSS and vanilla JavaScript and published at <https://www.tahaamin.org/>.
 
 ## Preview locally
 
@@ -19,12 +19,15 @@ The homepage keeps the hero in near-black, then alternates matte-silver and char
 ## Project structure
 
 ```text
-index.html       Homepage and page metadata
-style.css        Design system, responsive layouts and motion
-script.js        Navigation, project dialogs, gallery lightbox and interactions
-projects.js      Project and gallery content
-favicon.svg      MTA monogram favicon
-images/          Supplied portrait, project previews and interface study
+index.html          Homepage, structured data and page metadata
+style.css           Design system, responsive layouts and motion
+script.js           Navigation, project dialogs, gallery lightbox and interactions
+projects.js         Project and gallery content
+favicon.svg         TA monogram favicon
+apple-touch-icon.png Apple home-screen icon
+robots.txt          Crawler access rules and sitemap reference
+sitemap.xml         Canonical indexable URL list
+images/             Portrait variants, social preview and project images
 ```
 
 ## Update the portfolio
@@ -39,15 +42,15 @@ Edit `window.portfolioGallery` in `projects.js` to add an image path, category, 
 
 ### Replace the portrait or add creative assets
 
-Replace `images/main.webp` with the optimized portrait you want to use, keeping the same path or updating `index.html`. Update `images/main.png` too if you want the social-sharing preview to use the same portrait. The current gallery has one supplied interface study; no sketch or science-project images were included. Add those assets before describing or displaying them.
+The hero uses responsive WebP files generated from `images/main3.png`: update `images/main3-560.webp` and `images/main3-1122.webp` together if replacing the portrait. The 1200 × 630 `images/social-preview.jpg` is a separate Open Graph and X sharing graphic. The current gallery has one supplied interface study; no sketch or science-project images were included. Add those assets before describing or displaying them.
 
 ### Add a CV
 
-No CV PDF was present in the supplied files. Add the real PDF (for example, `documents/CV.pdf`) and add a download link to the hero only when that file is available. Do not add placeholder qualifications.
+The current CV is `cv.pdf`, linked from the hero. Replace it with an up-to-date document at that path when needed. Do not add placeholder qualifications.
 
 ### Social links and SEO
 
-Social links are in the contact section of `index.html`. Update them there if needed. Update the title, description and Open Graph/Twitter metadata in the `<head>` when the public-facing identity changes. The canonical URL and social-sharing URLs currently use `https://www.tahaamin.org/`.
+Social links are in the contact section of `index.html`. Update them there if needed. The preferred title and matching Open Graph/X title are `TAHA AMIN | Developer`; the description and canonical URL are also in the homepage `<head>`. Keep the social image at 1200 × 630 and update `sitemap.xml` only when canonical indexable pages are added. `hero.html` is a noindex alternate hero; `testi.html` is a noindex test page.
 
 ## GitHub Pages deployment
 
@@ -64,7 +67,7 @@ For a project repository, the Pages URL is usually `https://<username>.github.io
 
 ## Verified project references and limitations
 
-The project cards feature T-Attendie, AIMZ, JK Collection, Music and Tersynex Agency. Each project has a source repository and a live preview linked in its detail dialog. The first three projects use their supplied GIF previews, while Music and Tersynex Agency use their supplied screenshots. Tersynex Agency is an early-stage independent project started in September 2026.
+The project cards feature T-Attendie, AIMZ, JK Collection, Music, Toolify and Tersynex Agency. Each project has a source repository and a live preview linked in its detail dialog. AIMZ, T-Attendie and JK Collection use GIF previews; Music, Toolify and Tersynex Agency use screenshots. Tersynex Agency is an early-stage independent project started in September 2026.
 
-The supplied portrait files are `images/main.png` and `images/about.png`; this page uses the optimized `main.webp` image and keeps `main.png` for social sharing. The supplied project previews are the three GIFs plus `images/music.jpg` and `images/Tersynex.jpg`. The creative section presents Tersynex Agency. No CV PDF, sketch images or science-project photos were present. Travel is presented only as an interest; no destinations or trips are claimed.
+The supplied portrait is `images/main3.png`; the homepage uses its optimized responsive WebP variants. The supplied project previews are the three GIFs plus `images/music.jpg` and `images/Tersynex.jpg`. The creative section presents Tersynex Agency. No sketch images or science-project photos were present. Travel is presented only as an interest; no destinations or trips are claimed.
 

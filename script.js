@@ -63,6 +63,7 @@
     image.width = 1365;
     image.height = 767;
     image.loading = "lazy";
+    image.decoding = "async";
     imageWrap.append(image);
 
     const detail = document.createElement("span");
@@ -104,6 +105,7 @@
     image.width = 2000;
     image.height = 1125;
     image.loading = "lazy";
+    image.decoding = "async";
 
     const detail = document.createElement("span");
     detail.className = "gallery-detail";
