@@ -1,4 +1,4 @@
-# TAHA AMIN | Developer
+# TAHA AMIN | DEVELOPER
 
 A responsive, static portfolio for Taha Amin, a developer and visual creator in Islamabad. Built with semantic HTML, CSS and vanilla JavaScript and published at <https://www.tahaamin.org/>.
 
@@ -50,7 +50,7 @@ The current CV is `cv.pdf`, linked from the hero. Replace it with an up-to-date 
 
 ### Social links and SEO
 
-Social links are in the contact section of `index.html`. Update them there if needed. The preferred title and matching Open Graph/X title are `TAHA AMIN | Developer`; the description and canonical URL are also in the homepage `<head>`. Keep the social image at 1200 × 630 and update `sitemap.xml` only when canonical indexable pages are added. `hero.html` is a noindex alternate hero; `testi.html` is a noindex test page.
+Social links are in the contact section of `index.html`. Update them there if needed. The preferred title and matching Open Graph/X title are `TAHA AMIN | DEVELOPER`; the description and canonical URL are also in the homepage `<head>`. Keep the social image at 1200 × 630 and update `sitemap.xml` only when canonical indexable pages are added. `hero.html` is a noindex alternate hero; `testi.html` is a noindex test page.
 
 ## GitHub Pages deployment
 
