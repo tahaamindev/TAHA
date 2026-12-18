@@ -3,14 +3,12 @@
   const galleryItems = window.portfolioGallery || [];
   const projectGrid = document.querySelector("#project-grid");
   const galleryGrid = document.querySelector("#gallery-grid");
-  const projectDialog = document.querySelector("#project-dialog");
   const lightboxDialog = document.querySelector("#lightbox-dialog");
   const cursor = document.querySelector(".cursor-orb");
   const siteHeader = document.querySelector(".site-header");
   const menuToggle = document.querySelector(".menu-toggle");
   const navLinks = document.querySelector("#site-navigation");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  let projectTrigger = null;
   let galleryTrigger = null;
   let galleryIndex = 0;
 
@@ -49,11 +47,8 @@
   }, { passive: true });
 
   function createProjectCard(project, index) {
-    const card = document.createElement("button");
-    card.type = "button";
+    const card = document.createElement("article");
     card.className = `project-card${index === 0 ? " project-card-featured" : ""}`;
-    card.setAttribute("aria-label", `View ${project.name} project details`);
-    card.dataset.projectIndex = String(index);
 
     const imageWrap = document.createElement("span");
     imageWrap.className = "project-image-wrap";
@@ -66,6 +61,17 @@
     image.decoding = "async";
     imageWrap.append(image);
 
+    if (project.preview) {
+      const preview = document.createElement("a");
+      preview.className = "project-preview-link";
+      preview.href = project.preview;
+      preview.target = "_blank";
+      preview.rel = "noopener noreferrer";
+      preview.setAttribute("aria-label", `Preview ${project.name} (opens in a new tab)`);
+      preview.textContent = "PREVIEW";
+      imageWrap.append(preview);
+    }
+
     const detail = document.createElement("span");
     detail.className = "project-detail";
     const category = document.createElement("span");
@@ -74,11 +80,7 @@
     const title = document.createElement("span");
     title.className = "project-title";
     title.textContent = project.name;
-    const arrow = document.createElement("span");
-    arrow.className = "project-arrow";
-    arrow.setAttribute("aria-hidden", "true");
-    arrow.textContent = "";
-    detail.append(category, title, arrow);
+    detail.append(category, title);
     card.append(imageWrap, detail);
     return card;
   }
@@ -122,57 +124,11 @@
 
   galleryItems.forEach((item, index) => galleryGrid.append(createGalleryCard(item, index)));
 
-  function openProject(index, trigger) {
-    const project = projects[index];
-    if (!project) return;
-    projectTrigger = trigger;
-    const image = projectDialog.querySelector(".dialog-image");
-    image.src = project.image;
-    image.alt = project.imageAlt;
-    projectDialog.querySelector(".dialog-kicker").textContent = project.category;
-    projectDialog.querySelector("#project-dialog-title").textContent = project.name;
-    projectDialog.querySelector(".dialog-description").textContent = project.description;
-    const tags = projectDialog.querySelector(".dialog-tags");
-    tags.replaceChildren(...project.technologies.map((technology) => {
-      const tag = document.createElement("li");
-      tag.textContent = technology;
-      return tag;
-    }));
-    const source = projectDialog.querySelector(".dialog-source");
-    source.href = project.source;
-    const preview = projectDialog.querySelector(".dialog-preview");
-    if (project.preview) {
-      preview.href = project.preview;
-      preview.hidden = false;
-    } else {
-      preview.removeAttribute("href");
-      preview.hidden = true;
-    }
-    projectDialog.showModal();
-    if (document.body.classList.contains("custom-cursor-ready")) projectDialog.append(cursor);
-    projectDialog.querySelector(".dialog-close").focus();
-  }
-
   function closeDialog(dialog, trigger) {
     if (dialog.open) dialog.close();
     if (cursor && cursor.parentElement !== document.body) document.body.append(cursor);
     if (trigger?.isConnected) trigger.focus();
   }
-
-  projectGrid.addEventListener("click", (event) => {
-    const card = event.target.closest("[data-project-index]");
-    if (card) openProject(Number(card.dataset.projectIndex), card);
-  });
-  projectDialog.querySelector(".dialog-close").addEventListener("click", () => {
-    closeDialog(projectDialog, projectTrigger);
-  });
-  projectDialog.addEventListener("click", (event) => {
-    if (event.target === projectDialog) closeDialog(projectDialog, projectTrigger);
-  });
-  projectDialog.addEventListener("cancel", (event) => {
-    event.preventDefault();
-    closeDialog(projectDialog, projectTrigger);
-  });
 
   function showGalleryItem(index) {
     if (!galleryItems.length) return;

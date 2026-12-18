@@ -6,7 +6,6 @@ window.portfolioProjects = [
     image: "images/AIMZ.gif",
     imageAlt: "AIMZ luxury storefront with black and gold styling and a featured collection",
     technologies: ["HTML", "CSS", "JavaScript"],
-    source: "https://github.com/tahaamindev/AIMZ",
     preview: "https://tahaamindev.github.io/AIMZ/"
   },
   {
@@ -16,7 +15,6 @@ window.portfolioProjects = [
     image: "images/T-Attendie.gif",
     imageAlt: "T-Attendie attendance app interface showing session, student and QR card options",
     technologies: ["HTML", "CSS", "JavaScript", "PWA"],
-    source: "https://github.com/tahaamindev/T-Attendie",
     preview: "https://tahaamindev.github.io/T-Attendie/"
   },
   {
@@ -26,7 +24,6 @@ window.portfolioProjects = [
     image: "images/Tersynex.jpg",
     imageAlt: "Tersynex agency homepage with its navigation, headline and project enquiry button",
     technologies: ["Web design", "Creative direction"],
-    source: "https://github.com/Tersynex/agency",
     preview: "https://tersynex.github.io/agency/"
   },
   {
@@ -36,7 +33,6 @@ window.portfolioProjects = [
     image: "images/JK-Collection.gif",
     imageAlt: "JK Collection storefront landing page and featured shopping categories",
     technologies: ["HTML", "CSS", "JavaScript"],
-    source: "https://github.com/tahaamindev/JK-Collection",
     preview: "https://tahaamindev.github.io/JK-Collection/"
   },
   {
@@ -46,7 +42,6 @@ window.portfolioProjects = [
     image: "images/music.jpg",
     imageAlt: "T Music web app showing playlist, song queue and audio controls",
     technologies: ["HTML", "CSS", "JavaScript"],
-    source: "https://github.com/tahaamindev/music",
     preview: "https://tahaamindev.github.io/music/"
   },
   {
@@ -56,8 +51,16 @@ window.portfolioProjects = [
     image: "images/toolify.jpg",
     imageAlt: "Toolify tool library homepage showing categories, add tool form and saved tools grid",
     technologies: ["HTML", "CSS", "JavaScript"],
-    source: "https://github.com/tahaamindev/toolify",
     preview: "https://tahaamindev.github.io/toolify/"
+  },
+  {
+    name: "WP DESIGNER LAB",
+    category: "WordPress developer portfolio",
+    description: "A professional portfolio website for a WordPress developer, designed to present their services, showcase selected work, and help prospective clients get in touch.",
+    image: "images/wp-designer-lab.jpg",
+    imageAlt: "WP Designer Lab website for a WordPress developer",
+    technologies: ["WordPress"],
+    preview: "https://tahaamindev.github.io/wp-designer-lab"
   }
 ];
 

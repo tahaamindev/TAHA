@@ -1433,14 +1433,11 @@ img {
 .project-card {
   display: block;
   min-width: 0;
-  padding: 0;
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, .1);
   border-radius: 20px;
   background: linear-gradient(145deg, #191a1b, #121314 74%);
   color: var(--text);
-  cursor: pointer;
-  text-align: left;
   transition: border-color var(--motion), transform 500ms var(--ease-out), box-shadow var(--motion);
 }
 
@@ -1474,6 +1471,56 @@ img {
   transition: transform 700ms var(--ease-out), filter 500ms var(--ease-out);
 }
 
+.project-preview-link {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: inline-flex;
+  min-height: 46px;
+  padding: 0 24px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, .85);
+  border-radius: 999px;
+  background: rgba(0, 0, 0, .82);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, .22);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  backdrop-filter: blur(18px) saturate(180%);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: .12em;
+  text-decoration: none;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, calc(-50% + 8px)) scale(.96);
+  transition: opacity var(--motion), transform var(--motion), background var(--motion);
+}
+
+.project-card:hover .project-preview-link,
+.project-card:focus-within .project-preview-link {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.project-preview-link:hover {
+  background: rgba(0, 0, 0, .96);
+}
+
+.project-preview-link:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .project-preview-link {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translate(-50%, -50%);
+  }
+}
+
 .project-card:hover .project-image-wrap img {
   transform: scale(1.025);
   filter: saturate(1);
@@ -1500,20 +1547,6 @@ img {
   font-size: 20px;
   font-weight: 540;
   letter-spacing: -.035em;
-}
-
-.project-arrow {
-  position: absolute;
-  top: 50%;
-  right: 25px;
-  color: #c9c8c5;
-  font-size: 19px;
-  transform: translateY(-50%);
-  transition: transform var(--motion);
-}
-
-.project-card:hover .project-arrow {
-  transform: translate(3px, -3px);
 }
 
 .project-footnote {
@@ -2063,11 +2096,6 @@ img {
   transition-delay: 160ms;
 }
 
-dialog {
-  color: var(--text);
-}
-
-.project-dialog,
 .lightbox-dialog {
   width: min(900px, calc(100% - 32px));
   max-width: none;
@@ -2080,18 +2108,12 @@ dialog {
   box-shadow: 0 30px 100px rgba(0, 0, 0, .65);
 }
 
-.project-dialog::backdrop,
 .lightbox-dialog::backdrop {
   background: rgba(3, 3, 3, .8);
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
 }
 
-.dialog-shell {
-  position: relative;
-}
-
-.dialog-close,
 .lightbox-close {
   position: absolute;
   z-index: 3;
@@ -2108,172 +2130,6 @@ dialog {
   font-size: 24px;
   line-height: 1;
   cursor: pointer;
-}
-
-.dialog-image-wrap {
-  overflow: hidden;
-  aspect-ratio: 16 / 8.4;
-  background: #202122;
-}
-
-.dialog-image {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.dialog-content {
-  padding: clamp(24px, 5vw, 42px);
-}
-
-.dialog-kicker {
-  margin-bottom: 10px;
-}
-
-.dialog-content h2 {
-  margin-bottom: 13px;
-  font-size: clamp(30px, 5vw, 45px);
-  font-weight: 540;
-  letter-spacing: -.055em;
-  line-height: 1.05;
-}
-
-.dialog-description {
-  max-width: 610px;
-  margin-bottom: 20px;
-  color: #b8b7b4;
-  font-size: 13px;
-  line-height: 1.8;
-}
-
-.dialog-tags {
-  display: flex;
-  margin: 0;
-  padding: 0;
-  flex-wrap: wrap;
-  gap: 7px;
-  list-style: none;
-}
-
-.dialog-tags li {
-  padding: 6px 10px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  color: #c9c8c5;
-  font-size: 10px;
-}
-
-.dialog-actions {
-  display: flex;
-  margin-top: 27px;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.dialog-actions .button {
-  min-width: 138px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-height: 42px;
-  padding: 0 17px;
-  border: 1px solid var(--line-strong);
-  border-radius: 999px;
-  background: transparent;
-  color: var(--text);
-  font-size: 12px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: transform .2s, background .2s, border-color .2s, color .2s;
-  cursor: pointer;
-}
-
-.dialog-actions .button:hover {
-  transform: translateY(-2px);
-  border-color: var(--accent);
-}
-
-.dialog-source {
-  color: var(--text-soft);
-}
-
-.dialog-source:hover {
-  color: var(--text);
-  border-color: var(--line-strong);
-}
-
-.dialog-preview {
-  background: #f5f5f7;
-  color: #080808;
-  border-color: #f5f5f7;
-}
-
-.dialog-preview:hover {
-  background: #d8d8dc;
-  border-color: #d8d8dc;
-  transform: translateY(-2px);
-}
-
-/* Project dialog: image full, overlay at bottom */
-.dialog-close {
-  z-index: 4;
-}
-
-.project-dialog .dialog-image-wrap {
-  width: 100%;
-  overflow: hidden;
-  aspect-ratio: 16 / 8.4;
-  background: #202122;
-}
-
-.project-dialog .dialog-image {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.project-dialog .dialog-overlay {
-  position: absolute;
-  inset: 0;
-  z-index: 3;
-  background: linear-gradient(to top, #151617, transparent 55%);
-  padding: clamp(24px, 5vw, 42px);
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  gap: 14px;
-  color: #fff;
-}
-
-.project-dialog .dialog-overlay .dialog-content {
-  padding: 0;
-  margin: 0;
-}
-
-.project-dialog .dialog-overlay .dialog-content h2 {
-  color: #fff;
-  margin-bottom: 8px;
-}
-
-.project-dialog .dialog-overlay .dialog-description {
-  color: #e8e7e4;
-  margin: 0 0 12px 0;
-  font-size: 13px;
-  line-height: 1.5;
-}
-
-.project-dialog .dialog-overlay .dialog-tags {
-  margin: 0 0 12px 0;
-  gap: 8px;
-}
-
-.project-dialog .dialog-overlay .dialog-actions {
-  margin-top: 0;
-  display: flex;
-  gap: 10px;
 }
 
 .lightbox-dialog {
@@ -2523,10 +2379,6 @@ dialog {
     padding: 17px 20px;
   }
 
-  .project-arrow {
-    right: 20px;
-  }
-
   .creative-section {
     padding-block: 92px;
   }
@@ -2602,28 +2454,6 @@ dialog {
 
   .footer-bottom {
     min-height: 36px;
-  }
-
-  .project-dialog {
-    width: calc(100% - 22px);
-    max-height: 92vh;
-    border-radius: 19px;
-  }
-
-  .dialog-image-wrap {
-    aspect-ratio: 1.25 / 1;
-  }
-
-  .dialog-image {
-    object-position: center;
-  }
-
-  .dialog-content {
-    padding: 23px;
-  }
-
-  .dialog-actions .button {
-    min-height: 46px;
   }
 
   .lightbox-dialog {
