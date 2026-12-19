@@ -55,8 +55,8 @@
     const image = document.createElement("img");
     image.src = project.image;
     image.alt = project.imageAlt;
-    image.width = 1365;
-    image.height = 767;
+    image.width = project.imageWidth || 1365;
+    image.height = project.imageHeight || 767;
     image.loading = "lazy";
     image.decoding = "async";
     imageWrap.append(image);
@@ -104,8 +104,8 @@
     const image = document.createElement("img");
     image.src = item.image;
     image.alt = item.alt;
-    image.width = 2000;
-    image.height = 1125;
+    image.width = item.imageWidth || 1355;
+    image.height = item.imageHeight || 767;
     image.loading = "lazy";
     image.decoding = "async";
 
@@ -186,11 +186,6 @@
     if (lightboxDialog.open) {
       event.preventDefault();
       closeDialog(lightboxDialog, galleryTrigger);
-      return;
-    }
-    if (projectDialog.open) {
-      event.preventDefault();
-      closeDialog(projectDialog, projectTrigger);
       return;
     }
     if (menuToggle.getAttribute("aria-expanded") === "true") {

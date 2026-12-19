@@ -1,6 +1,6 @@
 # TAHA AMIN | WEB DESIGNER & DEVELOPER
 
-A responsive, static portfolio for Taha Amin, a developer and visual creator in Islamabad. Built with semantic HTML, CSS and vanilla JavaScript and published at <https://www.tahaamin.org/>.
+A responsive, static portfolio for Taha Amin, a developer and visual creator in Islamabad. Built with semantic HTML, CSS and vanilla JavaScript and published at <https://tahaamin.org/>.
 
 ## Preview locally
 
@@ -23,9 +23,17 @@ index.html          Homepage, structured data and page metadata
 style.css           Design system, responsive layouts and motion
 script.js           Navigation, project dialogs, gallery lightbox and interactions
 projects.js         Project and gallery content
-favicon.svg         White/silver T favicon
+favicon.svg         White/silver T favicon (SVG master)
+favicon.ico         Multi-size ICO (16, 32, 48)
+favicon-48x48.png   48px PNG favicon
+favicon-96x96.png   96px PNG favicon
+apple-touch-icon.png  180px iOS home-screen icon
+icon-192.png        192px web app icon
+icon-512.png        512px web app icon
+manifest.webmanifest  Web app manifest
 robots.txt          Crawler access rules and sitemap reference
 sitemap.xml         Canonical indexable URL list
+SEO_AUDIT_REPORT.md  SEO audit, changes, tests and manual follow-ups
 images/             Portrait variants, social preview and project images
 ```
 
@@ -49,7 +57,7 @@ The current CV is `cv.pdf`, linked from the hero. Replace it with an up-to-date 
 
 ### Social links and SEO
 
-Social links are in the contact section of `index.html`. Update them there if needed. The preferred title and matching Open Graph/X title are `TAHA AMIN | WEB DESIGNER & DEVELOPER`; the description and canonical URL are also in the homepage `<head>`. Keep the social image at 1200 × 630 and update `sitemap.xml` only when canonical indexable pages are added. `hero.html` is a noindex alternate hero; `testi.html` is a noindex test page.
+Social links are in the contact section of `index.html`. Update them there if needed. The preferred title and matching Open Graph/X title are `Taha Amin | Web Developer Portfolio & AI Explorer`; the description and canonical URL (`https://tahaamin.org/`) are also in the homepage `<head>`. Keep the social image at 1200 × 630 and update `sitemap.xml` only when canonical indexable pages are added. `hero.html` is a noindex alternate hero; `testi.html` is a noindex test page. Favicon masters are derived from `favicon.svg`; regenerate the PNG/ICO set from the same design if the logo changes. See `SEO_AUDIT_REPORT.md` for Google Search Console setup steps.
 
 ## GitHub Pages deployment
 
@@ -60,9 +68,10 @@ Social links are in the contact section of `index.html`. Update them there if ne
 5. Under **Build and deployment**, choose **Deploy from a branch**.
 6. Select the branch containing the site (commonly `main`) and the `/ (root)` folder, then save.
 7. Wait for GitHub Pages to finish publishing. Use the URL shown in **Settings > Pages** to confirm the published site.
-8. The published portfolio URL is <https://www.tahaamin.org/>; the canonical and social-sharing URLs in `index.html` use this address.
+8. The published portfolio URL is <https://tahaamin.org/>; the canonical and social-sharing URLs in `index.html` use this address.
+9. In **Settings > Pages > Custom domain**, the value must be `tahaamin.org` (matching the repository `CNAME` file), and **Enforce HTTPS** must stay enabled.
 
-For a project repository, the Pages URL is usually `https://<username>.github.io/<repository>/`. For a user site repository named `<username>.github.io`, the URL is usually `https://<username>.github.io/`. The custom-domain hostname for this portfolio is configured in `CNAME` as `www.tahaamin.org`.
+For a project repository, the Pages URL is usually `https://<username>.github.io/<repository>/`. For a user site repository named `<username>.github.io`, the URL is usually `https://<username>.github.io/`. The custom-domain hostname for this portfolio is configured in `CNAME` as `tahaamin.org`. DNS already has apex `A` records pointing to GitHub Pages and a `www` CNAME to `tahaamindev.github.io`, so GitHub Pages automatically 301-redirects `www.tahaamin.org` and HTTP requests to `https://tahaamin.org/`. DNS changes can take up to 24 hours to propagate; confirm after pushing the `CNAME` change.
 
 ## Verified project references and limitations
 
