@@ -1,314 +1,646 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noindex, follow">
-  <title>MacBook Test</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taha Amin | Web Developer Portfolio &amp; AI Explorer</title>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="Taha Amin">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta name="description"
+    content="Explore Taha Amin's personal portfolio of responsive websites, HTML, CSS and JavaScript projects, AI experiments and creative work from Islamabad.">
+  <link rel="canonical" href="https://tahaamin.org/">
 
-    body {
-      min-height: 100vh;
-      margin: 0;
-      display: grid;
-      place-items: center;
-      overflow: hidden;
-      background:
-        radial-gradient(circle at 50% 20%, rgba(255, 255, 255, 0.95), transparent 28%),
-        linear-gradient(135deg, #dfe8f2, #aeb8c5);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
+  <meta name="google-site-verification" content="UUZlx-FWwIVaNlmH-09lIXWAY1Qk2onSddf-4qUDwtg" />
 
-    .macbook {
-      width: min(82vw, 780px);
-      filter: drop-shadow(0 30px 24px rgba(30, 40, 55, 0.28));
-    }
+  <meta property="og:title" content="Taha Amin | Web Developer Portfolio &amp; AI Explorer">
+  <meta property="og:description"
+    content="Explore Taha Amin's personal portfolio of responsive websites, HTML, CSS and JavaScript projects, AI experiments and creative work from Islamabad.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tahaamin.org/">
+  <meta property="og:site_name" content="Taha Amin">
+  <meta property="og:image" content="https://tahaamin.org/images/social-preview.jpg">
+  <meta property="og:image:secure_url" content="https://tahaamin.org/images/social-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Taha Amin portfolio preview with a monochrome portrait and developer title">
+  <meta property="og:locale" content="en_US">
 
-    .screen {
-      position: relative;
-      aspect-ratio: 16 / 10;
-      padding: 12px 12px 18px;
-      border: 2px solid #22262b;
-      border-radius: 18px 18px 8px 8px;
-      background: linear-gradient(145deg, #565d64, #171a1e 12%, #090a0c 88%, #3d4247);
-    }
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Taha Amin | Web Developer Portfolio &amp; AI Explorer">
+  <meta name="twitter:description"
+    content="Explore Taha Amin's personal portfolio of responsive websites, HTML, CSS and JavaScript projects, AI experiments and creative work from Islamabad.">
+  <meta name="twitter:image" content="https://tahaamin.org/images/social-preview.jpg">
+  <meta name="twitter:image:alt" content="Taha Amin portfolio preview with a monochrome portrait and developer title">
 
-    .camera {
-      position: absolute;
-      top: 5px;
-      left: 50%;
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      background: #0a1520;
-      transform: translateX(-50%);
-      box-shadow: inset 0 0 2px #42678c;
-    }
 
-    .display {
-      height: 100%;
-      border-radius: 6px;
-      background:
-        radial-gradient(circle at 78% 22%, rgba(255, 255, 255, 0.16), transparent 18%),
-        linear-gradient(135deg, #1b2736, #4b6682 58%, #c58f72);
-      overflow: hidden;
-    }
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/webp" sizes="48x48" href="/favicon-48x48.webp">
+  <link rel="icon" type="image/webp" sizes="96x96" href="/favicon-96x96.webp">
 
-    .menu {
-      height: 28px;
-      display: flex;
-      align-items: center;
-      gap: 7px;
-      padding: 0 12px;
-      color: white;
-      background: rgba(255, 255, 255, 0.12);
-      backdrop-filter: blur(12px);
-      font-size: 11px;
-    }
+  <!-- Apple Touch Icon -->
+  <link rel="apple-touch-icon" href="/apple-touch-icon.webp">
 
-    .apple {
-      margin-right: 3px;
-      position: relative;
-      width: 11px;
-      height: 12px;
-      display: inline-block;
-      border-radius: 48% 48% 54% 54%;
-      background: #fff;
-      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
-    }
+  <!-- Web App Manifest -->
+  <link rel="manifest" href="/manifest.webmanifest">
 
-    .apple::before {
-      content: "";
-      position: absolute;
-      width: 5px;
-      height: 3px;
-      left: 6px;
-      top: -2px;
-      border-radius: 100% 0 100% 0;
-      background: #fff;
-      transform: rotate(-30deg);
-    }
+  <!-- Preload Main Hero Image -->
+  <link rel="preload" as="image" href="images/main3-1122.webp"
+    imagesrcset="images/main3-560.webp 560w, images/main3-1122.webp 1122w" imagesizes="(max-width: 620px) 100vw, 57vw"
+    type="image/webp" fetchpriority="high">
 
-    .apple::after {
-      content: "";
-      position: absolute;
-      width: 5px;
-      height: 6px;
-      right: -1px;
-      top: 2px;
-      border-radius: 50%;
-      background: #4d6478;
-    }
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="/style.css">
 
-    .menu-right {
-      margin-left: auto;
-    }
+  <!-- Structured Data -->
+  <script type="application/ld+json">
 
-    .desktop {
-      position: relative;
-      height: calc(100% - 28px);
-    }
-
-    .desktop::before {
-      content: "";
-      position: absolute;
-      width: 180px;
-      height: 180px;
-      right: -70px;
-      bottom: -95px;
-      border-radius: 50%;
-      background: rgba(255, 221, 177, 0.12);
-      filter: blur(2px);
-    }
-
-    .desktop-label {
-      position: absolute;
-      top: 12px;
-      left: 14px;
-      color: rgba(255, 255, 255, 0.72);
-      font-size: clamp(7px, 1.2vw, 11px);
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    .folders {
-      position: absolute;
-      top: 38px;
-      right: 18px;
-      display: grid;
-      gap: 12px;
-    }
-
-    .folder {
-      display: grid;
-      justify-items: center;
-      gap: 3px;
-      color: white;
-      font-size: clamp(7px, 1.2vw, 10px);
-      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
-    }
-
-    .folder-icon {
-      position: relative;
-      width: clamp(30px, 5vw, 46px);
-      height: clamp(21px, 3.7vw, 34px);
-      border-radius: 4px 7px 7px 7px;
-      background: linear-gradient(145deg, #79b8f2, #3e78bd);
-      box-shadow: 0 3px 7px rgba(0, 0, 0, 0.24);
-    }
-
-    .folder-icon::before {
-      content: "";
-      position: absolute;
-      left: 3px;
-      top: -5px;
-      width: 43%;
-      height: 8px;
-      border-radius: 4px 4px 0 0;
-      background: #76b2e9;
-    }
-
-    .welcome {
-      position: absolute;
-      left: 50%;
-      top: 46%;
-      width: 80%;
-      color: white;
-      text-align: center;
-      transform: translate(-50%, -50%);
-      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
-    }
-
-    .welcome h1 {
-      margin: 0 0 8px;
-      font-size: clamp(25px, 5vw, 48px);
-      font-weight: 650;
-      letter-spacing: -0.04em;
-    }
-
-    .welcome p {
-      margin: 0;
-      font-size: clamp(12px, 2vw, 17px);
-      opacity: 0.86;
-    }
-
-    .welcome .name {
-      display: inline-block;
-      margin-top: 13px;
-      padding: 6px 12px;
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.12);
-      backdrop-filter: blur(10px);
-      font-size: clamp(9px, 1.4vw, 12px);
-      letter-spacing: 0.18em;
-    }
-
-    .dock {
-      position: absolute;
-      left: 50%;
-      bottom: 8px;
-      display: flex;
-      gap: 7px;
-      padding: 7px;
-      border: 1px solid rgba(255, 255, 255, 0.24);
-      border-radius: 13px;
-      background: rgba(235, 240, 245, 0.22);
-      backdrop-filter: blur(16px);
-      transform: translateX(-50%);
-    }
-
-    .icon {
-      width: clamp(24px, 4vw, 38px);
-      height: clamp(24px, 4vw, 38px);
-      border-radius: 9px;
-      background: linear-gradient(145deg, #73baf7, #2d65bd);
-      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.22);
-    }
-
-    .icon:nth-child(2) {
-      background: linear-gradient(145deg, #8fe6a2, #34a05e);
-    }
-
-    .icon:nth-child(3) {
-      background: linear-gradient(145deg, #ffd46f, #ed7b35);
-    }
-
-    .icon:nth-child(4) {
-      background: linear-gradient(145deg, #eeb0db, #9f55b7);
-    }
-
-    .icon:nth-child(5) {
-      background: linear-gradient(145deg, #8d8d93, #303236);
-    }
-
-    .base {
-      position: relative;
-      height: 26px;
-      margin: 0 -7%;
-      border-radius: 3px 3px 18px 18px;
-      background: linear-gradient(180deg, #dfe3e7 0%, #8e949a 38%, #5f656b 74%, #cfd3d6 100%);
-      border: 1px solid #747a80;
-      box-shadow: inset 0 2px 3px rgba(255, 255, 255, 0.9);
-      transform: perspective(180px) rotateX(18deg);
-    }
-
-    .base::after {
-      content: "";
-      position: absolute;
-      left: 42%;
-      top: 0;
-      width: 16%;
-      height: 7px;
-      border-radius: 0 0 8px 8px;
-      background: #aeb3b7;
-    }
-  </style>
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://tahaamin.org/#person",
+            "name": "Taha Amin",
+            "alternateName": "M Taha Amin",
+            "url": "https://tahaamin.org/",
+            "image": "https://tahaamin.org/images/main3-1122.webp",
+            "jobTitle": "Web Developer",
+            "description": "Student, web developer, AI explorer and visual creator based in Islamabad, Pakistan.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Islamabad",
+              "addressCountry": "PK"
+            },
+            "knowsAbout": [
+              "HTML",
+              "CSS",
+              "JavaScript",
+              "Responsive web design",
+              "UI design",
+              "Web animations",
+              "AI tools and agents",
+              "AI image creation",
+              "Visual design"
+            ],
+            "sameAs": [
+              "https://github.com/tahaamindev",
+              "https://www.linkedin.com/in/m-taha-amin/",
+              "https://www.instagram.com/m.tahaamin",
+              "https://www.tiktok.com/@tahaamin504/",
+              "https://www.facebook.com/people/M-Taha-Amin/61593492703992/"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "General inquiries",
+              "url": "https://wa.me/923139427015"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://tahaamin.org/#website",
+            "url": "https://tahaamin.org/",
+            "name": "Taha Amin Portfolio",
+            "description": "Personal portfolio of Taha Amin: responsive web development, AI experiments and creative work.",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://tahaamin.org/#person" }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://tahaamin.org/#profilepage",
+            "url": "https://tahaamin.org/",
+            "name": "Taha Amin | Web Developer Portfolio & AI Explorer",
+            "description": "Explore Taha Amin's personal portfolio of responsive websites, HTML, CSS and JavaScript projects, AI experiments and creative work from Islamabad.",
+            "inLanguage": "en",
+            "isPartOf": { "@id": "https://tahaamin.org/#website" },
+            "about": { "@id": "https://tahaamin.org/#person" },
+            "mainEntity": { "@id": "https://tahaamin.org/#person" }
+          }
+        ]
+      }
+    </script>
+  <script src="projects.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
+
 <body>
-  <div class="macbook" aria-label="MacBook style test display">
-    <div class="screen">
-      <div class="camera"></div>
-      <div class="display">
-        <div class="menu">
-          <span class="apple" aria-label="Apple"></span>
-          <strong>Finder</strong>
-          <span>File</span>
-          <span>Edit</span>
-          <span>View</span>
-          <span class="menu-right">Wi-Fi &nbsp; Tue 19:32</span>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="cursor-orb" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="wordmark" href="#home" aria-label="M Taha Amin, home">
+        <span class="monogram" aria-hidden="true">M<span>T</span>A</span>
+        <span class="wordmark-name">M Taha Amin</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <div class="nav-links" id="site-navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#creative">Creative</a>
+        <a class="nav-contact" href="https://wa.me/923139427015" target="_blank" rel="noopener noreferrer"
+          title="Chat on WhatsApp">Let's talk on WhatsApp </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="stage">
+        <div class="watermark" aria-hidden="true">TAHA</div>
+        <div class="portrait-glow" aria-hidden="true"></div>
+        <div class="portrait-wrap">
+          <img class="portrait" src="images/main3-1122.webp"
+            srcset="images/main3-560.webp 560w, images/main3-1122.webp 1122w" sizes="(max-width: 620px) 100vw, 57vw"
+            alt="Portrait of Taha Amin" width="1122" height="1402" fetchpriority="high">
         </div>
-        <div class="desktop">
-          <div class="desktop-label">TAHA Desktop</div>
-          <div class="folders" aria-label="Desktop folders">
-            <div class="folder">
-              <div class="folder-icon"></div>
-              <span>Projects</span>
-            </div>
-            <div class="folder">
-              <div class="folder-icon"></div>
-              <span>Documents</span>
+
+        <div class="left-content">
+          <p class="eyebrow animate">Web developer, AI explorer, Visual creator</p>
+          <h1 class="animate delay-1" id="hero-title">
+            <span>M TAHA</span>
+            <span class="outline">AMIN.</span>
+          </h1>
+          <p class="description animate delay-2">I build what I'm curious about - thoughtful websites, digital
+            experiences, and creative experiments shaped by code and imagination.</p>
+          <div class="actions animate delay-3">
+            <a class="btn btn-primary" href="#projects">Explore my work </a>
+            <a class="btn btn-secondary" href="cv.pdf" target="_blank" rel="noopener noreferrer">Download CV </a>
+          </div>
+        </div>
+
+        <aside class="socials" aria-label="Social media links">
+          <span class="social-label">Find me online</span>
+          <a class="social-link" href="https://www.instagram.com/m.tahaamin" target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram" title="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8Zm4.2 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.2-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z" />
+            </svg>
+            <span class="social-link-name" aria-hidden="true">Instagram</span>
+          </a>
+          <a class="social-link" href="https://www.tiktok.com/@tahaamin504/" target="_blank" rel="noopener noreferrer"
+            aria-label="TikTok" title="TikTok">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M19.6 7.2a7.2 7.2 0 0 1-4.4-1.5v8.1a6.3 6.3 0 1 1-6.3-6.3c.4 0 .8 0 1.2.1v3.5a3 3 0 1 0 1.6 2.7V2h3.5c.3 2.5 2.1 4.4 4.4 4.7v.5Z" />
+            </svg>
+            <span class="social-link-name" aria-hidden="true">TikTok</span>
+          </a>
+          <a class="social-link" href="https://github.com/tahaamindev" target="_blank" rel="noopener noreferrer"
+            aria-label="GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 .8a11.2 11.2 0 0 0-3.5 21.8c.6.1.8-.3.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 .1.7 2.1 3.3 1.5.1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.3.8 1 .8 2v2.9c0 .3.2.7.8.6A11.2 11.2 0 0 0 12 .8Z" />
+            </svg>
+            <span class="social-link-name" aria-hidden="true">GitHub</span>
+          </a>
+          <a class="social-link" href="https://www.linkedin.com/in/m-taha-amin/" target="_blank"
+            rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M5.2 3a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4ZM3.3 9h3.8v12H3.3V9Zm6.1 0H13v1.6h.1a4.1 4.1 0 0 1 3.7-2c4 0 4.7 2.6 4.7 6V21h-3.8v-5.7c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1V21H9.4V9Z" />
+            </svg>
+            <span class="social-link-name" aria-hidden="true">LinkedIn</span>
+          </a>
+          <a class="social-link" href="https://www.facebook.com/people/M-Taha-Amin/61593492703992/" target="_blank"
+            rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.1H7v3.2h2.8V21h3.7Z" />
+            </svg>
+            <span class="social-link-name" aria-hidden="true">Facebook</span>
+          </a>
+          <a class="social-link" href="https://wa.me/923139427015" target="_blank" rel="noopener noreferrer"
+            aria-label="WhatsApp" title="WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 2a9.7 9.7 0 0 0-8.3 14.7L2.4 22l5.4-1.4A9.7 9.7 0 1 0 12 2Zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-3.2.8.9-3.1-.2-.3A8 8 0 1 1 12 19.7Zm4.4-6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.1.2-.3.2-.4.1-.2 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.3c.1.2 1.6 2.5 3.8 3.4.5.2.9.4 1.2.4.5.2 1 .2 1.4.1.4-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3Z" />
+            </svg>
+            <span class="social-link-name" aria-hidden="true">WhatsApp</span>
+          </a>
+          <span class="social-line" aria-hidden="true"></span>
+        </aside>
+
+        <div class="bottom-note">
+          <span>Independent mind. Always learning.</span>
+          <span><i class="line"></i>Scroll to explore</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-wrap about-section theme-silver" id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow">01. A little context</p>
+        <h2 id="about-title">Still curious.<br><span class="muted">Always becoming.</span></h2>
+      </div>
+      <div class="about-copy">
+        <p class="lead-copy">My interest in computers started around Grade 8. By Grade 9, I had made my first webpage, a
+          small beginning that opened up a much bigger world.</p>
+        <p>Through Grades 9 and 10, I kept building pages, websites and web apps while learning HTML, CSS and
+          JavaScript. Now, alongside my studies, I'm finding thoughtful new ways to bring ideas to life on screen.</p>
+        <p>I'm drawn to the mix of logic and imagination: a well-made interface, a sketch taking shape, or a science
+          project that makes you ask one more question.</p>
+        <div class="about-traits" aria-label="A few words that describe me">
+          <span>Curious</span><span>Ambitious</span><span>Creative</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education" aria-labelledby="education-title">
+      <div class="section-wrap">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow">02. The learning path</p>
+            <h2 id="education-title">Grounded in learning.</h2>
+          </div>
+          <p class="section-aside">An ongoing education, with a direction I'm working toward.</p>
+        </div>
+        <div class="card-grid" aria-label="Education cards">
+          <!-- CARD 1: Grade 8 -->
+          <div class="card reveal">
+            <div class="content">
+              <div class="back">
+                <div class="back-content">
+                  <strong class="cover-icon"></strong>
+                  <div class="cover-stack">
+                    <div class="cover-main">Grade 8</div>
+                    <div class="cover-sub">Islamabad</div>
+                    <div class="cover-sub">United City School System</div>
+                    <div class="cover-sub">D-13, Islamabad</div>
+                    <div class="cover-state">Completed</div>
+                  </div>
+                </div>
+              </div>
+              <div class="front">
+                <div class="front-content">
+                  <small class="badge">Completed, 2014-2024</small>
+                  <div class="description">
+                    <div class="title">
+                      <p class="title"><strong>United City School System</strong></p>
+                    </div>
+                    <div class="card-body">
+                      <p class="card-footer">Grade 8 from FDE, 616 / 700 marks</p>
+                      <p class="detail-line"><strong>Schooling:</strong> Playgroup to Grade 8 at the same school</p>
+                      <p class="detail-line"><strong>Roles:</strong> Class Monitor (Class 2-6), Proctor (Class 7), Head
+                        Proctor (Class 8)</p>
+                      <p class="detail-line"><strong>Activities:</strong> Stage performances & speeches (Classes 6-8);
+                        event hosting</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
-          <div class="welcome">
-            <h1>Welcome back, TAHA</h1>
-            <p>Your macOS testing workspace is ready.</p>
-            <span class="name">TAHA</span>
+
+          <!-- CARD 2: Matriculation -->
+          <div class="card reveal">
+            <div class="content">
+              <div class="back">
+                <div class="back-content">
+                  <strong class="cover-icon"></strong>
+                  <div class="cover-stack">
+                    <div class="cover-main">Matriculation</div>
+                    <div class="cover-sub">FBISE</div>
+                    <div class="cover-sub">IMCB G-9/4</div>
+                    <div class="cover-sub">975 / 1100 marks</div>
+                    <div class="cover-state">Completed</div>
+                  </div>
+                </div>
+              </div>
+              <div class="front">
+                <div class="front-content">
+                  <small class="badge">Completed, 2024-2026</small>
+                  <div class="description">
+                    <div class="title">
+                      <p class="title"><strong>IMCB G-9/4</strong></p>
+                    </div>
+                    <div class="card-body">
+                      <p class="card-footer">got 460/510 in SSC-I and then got 975/1100 marks in SSC-II</p>
+                      <p class="detail-line"><strong>Institution:</strong> IMCB G-9/4 Islamabad</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
-          <div class="dock" aria-hidden="true">
-            <div class="icon"></div>
-            <div class="icon"></div>
-            <div class="icon"></div>
-            <div class="icon"></div>
-            <div class="icon"></div>
+          <!-- CARD 3: First Year ICS -->
+          <div class="card reveal">
+            <div class="content">
+              <div class="back">
+                <div class="back-content">
+                  <strong class="cover-icon"></strong>
+                  <div class="cover-stack">
+                    <div class="cover-main">First Year, ICS</div>
+                    <div class="cover-sub">FBISE</div>
+                    <div class="cover-sub">KIPS College</div>
+                    <div class="cover-sub">G-9, Islamabad</div>
+                    <div class="cover-state">Currently studying</div>
+                  </div>
+                </div>
+              </div>
+              <div class="front">
+                <div class="front-content">
+                  <small class="badge">In Progress, 2026-2028</small>
+                  <div class="description">
+                    <div class="title">
+                      <p class="title"><strong>KIPS College</strong></p>
+                    </div>
+                    <div class="card-body">
+                      <p class="card-footer">Started KIPS 2026, HSSC expected 2028</p>
+                      <p class="detail-line"><strong>Subject:</strong> Computer Science (CSS) - interest in CS &
+                        software development</p>
+                      <p class="detail-line"><strong>Activities:</strong> Speeches at KIPS; studies continuing</p>
+                      <p class="detail-line"><strong>Goal:</strong> Working hard for good 1st-year marks</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 4: Future Goal -->
+          <div class="card reveal">
+            <div class="content">
+              <div class="back">
+                <div class="back-content">
+                  <strong class="cover-icon"></strong>
+                  <div class="cover-stack">
+                    <div class="cover-main">Future Goal</div>
+                    <div class="cover-sub">In Progress</div>
+                    <div class="cover-sub">BS Software Engineering</div>
+                    <div class="cover-sub">FAST University</div>
+                    <div class="cover-state">What I'm aiming for</div>
+                  </div>
+                </div>
+              </div>
+              <div class="front">
+                <div class="front-content">
+                  <small class="badge">In Progress, FAST University</small>
+                  <div class="description">
+                    <div class="title">
+                      <p class="title"><strong>BS Software Engineering</strong></p>
+                    </div>
+                    <div class="card-body">
+                      <p class="card-footer">Aim: BS in Software Engineering from FAST University</p>
+                      <p class="detail-line"><strong>Status:</strong> In progress - working toward admission and
+                        completion.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
+    </section>
+
+    <!-- Result-card preview modal -->
+    <dialog class="pdf-modal" id="pdfModal">
+      <div class="modal-card">
+        <button class="modal-close" id="modalClose" aria-label="Close result preview">x</button>
+        <div class="modal-body">
+          <div class="modal-title-wrap">
+            <div class="modal-title" id="modalPdfTitle">Result Card</div>
+          </div>
+          <div class="pdf-wrap">
+            <embed id="pdfEmbed" type="application/pdf" src="" width="100%" height="100%">
+            <div class="fallback" id="pdfFallback">
+              <p>PDF file not found or cannot be embedded.</p>
+              <a id="fallbackLink" href="cv.pdf" target="_blank" rel="noopener noreferrer">Open in new tab</a>
+            </div>
+          </div>
+          <p class="pdf-notice">Preview only - download and right-click are disabled.</p>
+        </div>
+      </div>
+    </dialog>
+
+    <section class="section section-wrap skills-section theme-silver" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading section-heading-row">
+        <div>
+          <p class="eyebrow">03. What I'm working with</p>
+          <h2 id="skills-title">Learning by doing.</h2>
+        </div>
+        <p class="section-aside">No scores, just an honest snapshot of where my curiosity is.</p>
+      </div>
+      <div class="skills-layout">
+        <div class="skill-list" aria-label="Development skills and current learning">
+          <div class="skill-row"><span class="skill-number">01</span><span class="skill-name">HTML &amp; CSS</span><span
+              class="skill-state">Building</span></div>
+          <div class="skill-row"><span class="skill-number">02</span><span class="skill-name">JavaScript</span><span
+              class="skill-state">Practicing</span></div>
+          <div class="skill-row"><span class="skill-number">03</span><span class="skill-name">Responsive
+              layouts</span><span class="skill-state">Building</span></div>
+          <div class="skill-row"><span class="skill-number">04</span><span class="skill-name">UI &amp; distinctive web
+              design</span><span class="skill-state">Exploring</span></div>
+          <div class="skill-row"><span class="skill-number">05</span><span class="skill-name">Web animations</span><span
+              class="skill-state">Practicing</span></div>
+        </div>
+        <aside class="tool-card" aria-labelledby="tools-title">
+          <p class="eyebrow">An evolving toolkit</p>
+          <h3 id="tools-title">Tools I use.</h3>
+          <p>A few tools I use while learning and building.</p>
+          <ul class="tool-list">
+            <li>Claude</li>
+            <li>ChatGPT</li>
+            <li>Manus</li>
+            <li>VS Code</li>
+            <li>Z.ai</li>
+            <li>Copilot</li>
+            <li>Qwen</li>
+            <li>Replit</li>
+            <li>Kimi</li>
+            <li>Canva</li>
+            <li>DeepSeek</li>
+            <li>Gemini</li>
+            <li>Flow</li>
+            <li>Meta AI</li>
+            <li>CapCut</li>
+            <li>NotebookLM</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="section-wrap">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow">04. Selected projects</p>
+            <h2 id="projects-title">Made to be explored.</h2>
+          </div>
+          <p class="section-aside">A few things I've built while learning to make ideas work on screen.</p>
+        </div>
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+        <p class="project-footnote">More experiments and ongoing work live on <a href="https://github.com/tahaamindev"
+            target="_blank" rel="noopener noreferrer">GitHub </a>.</p>
+      </div>
+    </section>
+
+    <section class="section section-wrap creative-section theme-silver" id="creative" aria-labelledby="creative-title">
+      <div class="section-heading section-heading-row">
+        <div>
+          <p class="eyebrow">05. Beyond the browser</p>
+          <h2 id="creative-title">Building Tersynex.</h2>
+        </div>
+        <p class="section-aside">My independent agency, started in September 2026. I'm currently developing its
+          direction and first projects.</p>
+      </div>
+      <div class="gallery-grid" id="gallery-grid" aria-label="Creative work gallery"></div>
+    </section>
+
+    <section class="section hobbies-section" id="hobbies" aria-labelledby="hobbies-title">
+      <div class="section-wrap hobbies-inner">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow">06. Hobbies and interests</p>
+            <h2 id="hobbies-title">Creating &amp; Exploring.</h2>
+          </div>
+          <p class="section-aside">Curiosity doesn't stop when the screen goes dark.</p>
+        </div>
+
+        <div class="hobbies-grid" aria-label="Hobbies and interests">
+          <article class="hobby-card reveal">
+            <div class="hobby-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                <line x1="3" y1="9" x2="21" y2="9" />
+                <line x1="9" y1="21" x2="9" y2="21" />
+                <line x1="15" y1="3" x2="15" y2="21" />
+              </svg>
+            </div>
+            <h3 class="hobby-title">Tinkering with hardware</h3>
+            <p class="hobby-copy">Arduino and ESP32 experiments that blend electronics, code, and problem-solving -
+              hand-built interactive science projects.</p>
+          </article>
+
+          <article class="hobby-card reveal">
+            <div class="hobby-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 19l7-7 3 3-7 7-3-3" />
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5" />
+                <path d="M2 2l7.586 7.586" />
+                <circle cx="11" cy="11" r="2" />
+              </svg>
+            </div>
+            <h3 class="hobby-title">Sketching &amp; painting</h3>
+            <p class="hobby-copy">A years-long practice of putting pen to paper, exploring form, light, and imagination
+              beyond the screen.</p>
+          </article>
+
+          <article class="hobby-card reveal">
+            <div class="hobby-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 2 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <h3 class="hobby-title">Vibe coding</h3>
+            <p class="hobby-copy">Small, moment-inspired projects where logic meets intuition and creativity leads the
+              way.</p>
+          </article>
+
+          <article class="hobby-card reveal">
+            <div class="hobby-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="12" y1="8" x2="12" y2="12" />
+                <line x1="12" y1="16" x2="12.01" y2="16" />
+              </svg>
+            </div>
+            <h3 class="hobby-title">Travel &amp; wonder</h3>
+            <p class="hobby-copy">Discovering new places with no itinerary - just an interest in seeing more of the
+              world.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-wrap contact-section theme-silver" id="contact" aria-labelledby="contact-title">
+      <div class="contact-intro">
+        <p class="eyebrow">07. Find me out there</p>
+        <h2 id="contact-title">Good things start<br>with a <span class="metal-text">hello.</span></h2>
+        <p>I'm always happy to connect, share what I'm learning or talk about a new idea.</p>
+      </div>
+      <div class="social-grid" aria-label="Social profiles">
+        <a href="https://github.com/tahaamindev" target="_blank"
+          rel="noopener noreferrer"><span>GH</span><span>GitHub</span><b aria-hidden="true"></b></a>
+        <a href="https://www.instagram.com/m.tahaamin" target="_blank"
+          rel="noopener noreferrer"><span>IG</span><span>Instagram</span><b aria-hidden="true"></b></a>
+        <a href="https://www.tiktok.com/@tahaamin504/" target="_blank"
+          rel="noopener noreferrer"><span>TK</span><span>TikTok</span><b aria-hidden="true"></b></a>
+        <a href="https://www.linkedin.com/in/m-taha-amin/" target="_blank"
+          rel="noopener noreferrer"><span>IN</span><span>LinkedIn</span><b aria-hidden="true"></b></a>
+        <a href="https://www.facebook.com/people/M-Taha-Amin/61593492703992/" target="_blank"
+          rel="noopener noreferrer"><span>FB</span><span>Facebook</span><b aria-hidden="true"></b></a>
+        <a href="https://wa.me/923139427015" target="_blank"
+          rel="noopener noreferrer"><span>WA</span><span>WhatsApp</span><b aria-hidden="true"></b></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="wordmark footer-wordmark" href="#home" aria-label="Back to top">
+          <span class="monogram" aria-hidden="true">M<span>T</span>A</span>
+          <span class="wordmark-name">M Taha Amin</span>
+        </a>
+        <p>Built with curiosity in Islamabad.</p>
+      </div>
+      <nav class="footer-group" aria-label="Footer sections">
+        <h2>Explore</h2>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#hobbies">Hobbies and interests</a>
+        <a href="#creative">Creative</a>
+      </nav>
+      <nav class="footer-group" aria-label="Contact and social links">
+        <h2>Connect</h2>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com/tahaamindev" target="_blank" rel="noopener noreferrer">GitHub </a>
+        <a href="https://www.instagram.com/m.tahaamin" target="_blank" rel="noopener noreferrer">Instagram </a>
+        <a href="https://www.tiktok.com/@tahaamin504/" target="_blank" rel="noopener noreferrer">TikTok </a>
+        <a href="https://www.linkedin.com/in/m-taha-amin/" target="_blank" rel="noopener noreferrer">LinkedIn </a>
+        <a href="https://www.facebook.com/people/M-Taha-Amin/61593492703992/" target="_blank"
+          rel="noopener noreferrer">Facebook </a>
+        <a href="https://wa.me/923139427015" target="_blank" rel="noopener noreferrer">WhatsApp </a>
+      </nav>
     </div>
-    <div class="base"></div>
-  </div>
+    <div class="footer-bottom">
+      <span class="copyright">Copyright <span id="current-year"></span> M Taha Amin</span>
+      <a class="back-to-top" href="#home">Back to top </a>
+    </div>
+  </footer>
+
+  <dialog class="lightbox-dialog" id="lightbox-dialog" aria-label="Creative work image viewer">
+    <div class="lightbox-shell">
+      <button class="lightbox-close" type="button" aria-label="Close image viewer">x</button>
+      <button class="lightbox-nav lightbox-previous" type="button" aria-label="Previous image"></button>
+      <figure>
+        <img class="lightbox-image" alt="">
+        <figcaption class="lightbox-caption"></figcaption>
+      </figure>
+      <button class="lightbox-nav lightbox-next" type="button" aria-label="Next image"></button>
+    </div>
+  </dialog>
 </body>
+
 </html>
