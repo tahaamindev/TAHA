@@ -225,9 +225,11 @@ def grid(items,cls="two"): return f'<div class="grid {cls}">'+"".join(f'<article
 def crumb(r,*mid): return '<p class="crumbs">'+f'<a href="{r}index.html">Home</a>'+"".join(f' / <a href="{r}{u}">{n}</a>' for u,n in mid)+'</p>'
 
 # ---------- home ----------
+TOP=[("t-attendie","T-Attendie","Web app"),("toolify","Toolify","Tool library"),("music","T Music","Music app"),("aimz","AIMZ","E-commerce")]
+top="".join(f'<li><a class="fact-project" href="projects/{s}.html"><img src="images/projects/{s}-640.webp" alt="{n} project screenshot" width="{DIMS[s][0]}" height="{DIMS[s][1]}" loading="lazy" decoding="async"><span><b>{n}</b>{k}</span></a></li>' for s,n,k in TOP)
 home=HERO + f'''
 <div class="v2">
-<div class="facts"><ul class="wrap"><li><b>{len(PROJECTS)}</b>case studies</li><li><b>ICS</b>student at KIPS College</li><li><b>975/1100</b>in matriculation</li><li><b>Islamabad</b>Pakistan</li></ul></div>'''
+<div class="facts"><div class="wrap"><p class="eyebrow">Top projects</p><ul class="fact-projects">{top}</ul></div></div>'''
 home+=sec(head("01. About","Still curious.<br><span class='muted'>Always becoming.</span>")+f'<div class="split"><p class="big">{ABOUT[0]}</p><div><p>{ABOUT[1]}</p>{chips(["Curious","Ambitious","Creative"])}<a class="more" href="about.html">My story →</a></div></div>',"silver")
 home+=sec(head("02. Selected projects","Made to be explored.","Real builds, each with its own case study.")+'<div class="grid two">'+"".join(card(p,"") for p in PROJECTS[:4])+'</div><p class="center"><a class="btn" href="projects.html">View all projects</a></p>')
 home+=sec(head("03. Skills","Learning by doing.","No scores, just an honest snapshot.")+skills_html("",False)+'<a class="more" href="skills.html">Skills and tools →</a>',"silver")
