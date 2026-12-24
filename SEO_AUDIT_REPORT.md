@@ -10,6 +10,28 @@
 
 ---
 
+## 0. Update — 24 December 2026 (multi-page rebuild + SEO strengthening)
+
+Sections 1–8 below document the original single-page audit and are kept intact for reference. The site has since been rebuilt as an 18-page static site (exact preserved navbar and hero, V2 multi-page layout). All existing Google and SEO signals were **retained**, not removed, and strengthened:
+
+**Preserved from the original site**
+- `google-site-verification` meta tag (`UUZlx-…`) on all 18 pages.
+- `www.tahaamin.org` as the sole canonical host (`CNAME`, canonical, OG, Twitter, JSON-LD, `robots.txt`, `sitemap.xml`).
+- `robots` + `googlebot` directives incl. `max-image-preview:large`, `max-snippet:-1`, `max-video-preview:-1` (`noindex,follow` on `404.html`).
+- Full OG set (`og:type`, `site_name`, `title`, `description`, `url`, `image`, `image:secure_url`, `image:type`, `image:width`, `image:height`, `image:alt`, `locale`), full Twitter card set, favicons/manifest, hero WebP preload with `type="image/webp"`, `fetchpriority`, responsive `srcset`, intrinsic dimensions, skip link, reduced motion and accessible navigation.
+- `Person`, `WebSite` and `ProfilePage` structured data with verified `sameAs`, WhatsApp `ContactPoint`, full `knowsAbout`, `@id` links and `inLanguage`.
+
+**Added in the SEO strengthening pass**
+- Every page now carries its own complete meta/OG/Twitter set, self-referencing canonical, `hreflang="en"` + `x-default`, per-page `og:image` (accurate dimensions and alt text), and a self-contained JSON-LD `@graph` with `Person`, `WebSite`, `WebPage`, `BreadcrumbList` (all `@id` references resolved), plus `ProfilePage` on the home page and `CreativeWork` (`@id`, `image`, `genre`, `keywords`, `creator`) on each of the 7 case studies.
+- `ItemList` of all 7 case studies on `projects.html`.
+- `sitemap.xml`: 18 indexable URLs (404 excluded) with `lastmod`, `changefreq`, `priority` and Google image-sitemap extensions (`xmlns:image`) for real page images; `robots.txt` unchanged with `Allow: /` and the www sitemap URL.
+- Richer, ~100–150-character descriptions for `contact.html`, `privacy.html` and `resume.html`; one H1 per page; internal-link clusters via related case studies on each case-study page, breadcrumbs and footer navigation.
+- Fixed a broken navbar monogram path (`../favicon.svg` → correct relative `favicon.svg`) so the logo image loads on every page.
+
+**Verification:** `python tools/build.py`, `python tools/validate.py` (18 pages, 0 missing links/assets, balanced HTML), `node --check assets/site.js`, headless Chromium check (18/18 pages, 0 console/page/HTTP errors, 0 horizontal overflow), plus a metadata/JSON-LD/sitemap audit (18 canonicals, 17 sitemap URLs, 0 unresolved `@id`s, 0 mismatched OG/Twitter/hreflang values). `tools/build.py` remains the single source of truth for regenerating pages, metadata and the sitemap.
+
+---
+
 ## 1. Verified identity facts used
 
 Taken only from existing project files (`PLAN.txt`, `index.html`, `README.md`, `projects.js`):

@@ -2,7 +2,7 @@
   "name": "taha",
   "version": "1.0.0",
   "description": "A responsive, static portfolio for Taha Amin, a developer and visual creator in Islamabad. Built with semantic HTML, CSS and vanilla JavaScript.",
-  "main": "projects.js",
+  "main": "assets/site.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },

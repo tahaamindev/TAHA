@@ -1,9 +1,64 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.tahaamin.org/</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://www.tahaamin.org/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+    <image:image><image:loc>https://www.tahaamin.org/images/main3-1122.webp</image:loc><image:title>Portrait of Taha Amin</image:title></image:image>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/t-attendie.webp</image:loc><image:title>T-Attendie website screenshot</image:title></image:image>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/toolify.webp</image:loc><image:title>Toolify website screenshot</image:title></image:image>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/music.webp</image:loc><image:title>T Music website screenshot</image:title></image:image>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/aimz.webp</image:loc><image:title>AIMZ website screenshot</image:title></image:image>
+  </url>
+  <url><loc>https://www.tahaamin.org/about.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image><image:loc>https://www.tahaamin.org/images/social-preview.jpg</image:loc><image:title>Taha Amin portfolio preview with a monochrome portrait and developer title</image:title></image:image>
+  </url>
+  <url><loc>https://www.tahaamin.org/education.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image><image:loc>https://www.tahaamin.org/images/social-preview.jpg</image:loc><image:title>Taha Amin portfolio preview with a monochrome portrait and developer title</image:title></image:image>
+  </url>
+  <url><loc>https://www.tahaamin.org/skills.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image><image:loc>https://www.tahaamin.org/images/social-preview.jpg</image:loc><image:title>Taha Amin portfolio preview with a monochrome portrait and developer title</image:title></image:image>
+  </url>
+  <url><loc>https://www.tahaamin.org/projects.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/t-attendie.webp</image:loc><image:title>T-Attendie website screenshot</image:title></image:image>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/toolify.webp</image:loc><image:title>Toolify website screenshot</image:title></image:image>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/music.webp</image:loc><image:title>T Music website screenshot</image:title></image:image>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/aimz.webp</image:loc><image:title>AIMZ website screenshot</image:title></image:image>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/jk-collection.webp</image:loc><image:title>JK Collection website screenshot</image:title></image:image>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/wp-designer-lab.webp</image:loc><image:title>WP Designer Lab website screenshot</image:title></image:image>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/tersynex.webp</image:loc><image:title>Tersynex Agency website screenshot</image:title></image:image>
+  </url>
+  <url><loc>https://www.tahaamin.org/projects/t-attendie.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/t-attendie.webp</image:loc><image:title>T-Attendie website screenshot</image:title></image:image>
+  </url>
+  <url><loc>https://www.tahaamin.org/projects/toolify.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/toolify.webp</image:loc><image:title>Toolify website screenshot</image:title></image:image>
+  </url>
+  <url><loc>https://www.tahaamin.org/projects/music.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/music.webp</image:loc><image:title>T Music website screenshot</image:title></image:image>
+  </url>
+  <url><loc>https://www.tahaamin.org/projects/aimz.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/aimz.webp</image:loc><image:title>AIMZ website screenshot</image:title></image:image>
+  </url>
+  <url><loc>https://www.tahaamin.org/projects/jk-collection.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/jk-collection.webp</image:loc><image:title>JK Collection website screenshot</image:title></image:image>
+  </url>
+  <url><loc>https://www.tahaamin.org/projects/wp-designer-lab.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/wp-designer-lab.webp</image:loc><image:title>WP Designer Lab website screenshot</image:title></image:image>
+  </url>
+  <url><loc>https://www.tahaamin.org/projects/tersynex.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/tersynex.webp</image:loc><image:title>Tersynex Agency website screenshot</image:title></image:image>
+  </url>
+  <url><loc>https://www.tahaamin.org/creative.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image><image:loc>https://www.tahaamin.org/images/projects/tersynex.webp</image:loc><image:title>Tersynex Agency website screenshot</image:title></image:image>
+  </url>
+  <url><loc>https://www.tahaamin.org/hobbies.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image><image:loc>https://www.tahaamin.org/images/social-preview.jpg</image:loc><image:title>Taha Amin portfolio preview with a monochrome portrait and developer title</image:title></image:image>
+  </url>
+  <url><loc>https://www.tahaamin.org/contact.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image><image:loc>https://www.tahaamin.org/images/social-preview.jpg</image:loc><image:title>Taha Amin portfolio preview with a monochrome portrait and developer title</image:title></image:image>
+  </url>
+  <url><loc>https://www.tahaamin.org/resume.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image><image:loc>https://www.tahaamin.org/images/social-preview.jpg</image:loc><image:title>Taha Amin portfolio preview with a monochrome portrait and developer title</image:title></image:image>
+  </url>
+  <url><loc>https://www.tahaamin.org/privacy.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.2</priority>
+    <image:image><image:loc>https://www.tahaamin.org/images/social-preview.jpg</image:loc><image:title>Taha Amin portfolio preview with a monochrome portrait and developer title</image:title></image:image>
   </url>
 </urlset>
