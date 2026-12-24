@@ -1882,6 +1882,211 @@ body.menu-open::before {
 .skip-link { transition: transform .5s var(--ease-spring), box-shadow var(--motion); }
 .skip-link:focus { box-shadow: 0 10px 30px rgba(0, 0, 0, .5), 0 0 20px rgba(255, 255, 255, .3); }
 
+/* About page portrait + banner background */
+.v2 .about-banner {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.v2 .about-banner .wrap {
+  position: relative;
+  z-index: 2;
+}
+
+.v2 .banner-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.v2 .banner-bg img {
+  position: absolute;
+  right: clamp(-20px, 4vw, 60px);
+  top: 50%;
+  transform: translateY(-45%);
+  width: min(34vw, 420px);
+  height: auto;
+  border-radius: 28px;
+  filter: blur(1px) saturate(0) brightness(0.78) contrast(1.05);
+  opacity: 0.46;
+  -webkit-mask-image: radial-gradient(ellipse 85% 85% at 50% 46%, #000 58%, transparent 100%);
+  mask-image: radial-gradient(ellipse 85% 85% at 50% 46%, #000 58%, transparent 100%);
+}
+
+.v2 .about-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(90deg, rgba(11,11,12,0.97) 0%, rgba(11,11,12,0.84) 36%, rgba(11,11,12,0.46) 66%, rgba(11,11,12,0.70) 100%),
+    linear-gradient(180deg, rgba(11,11,12,0.12) 0%, rgba(11,11,12,0.55) 100%);
+  pointer-events: none;
+}
+
+.v2 .about-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 420px) minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 72px);
+  align-items: center;
+}
+
+.v2 .about-portrait {
+  margin: 0;
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+}
+
+.v2 .about-portrait-frame {
+  position: relative;
+  border-radius: 26px;
+  isolation: isolate;
+}
+
+.v2 .about-portrait-frame::before {
+  content: "";
+  position: absolute;
+  inset: 10% 8% -2% 8%;
+  background: url("../taha.png") center / cover no-repeat;
+  filter: blur(34px) saturate(0);
+  opacity: 0.35;
+  z-index: 0;
+  border-radius: 30px;
+  transform: translateY(18px);
+  pointer-events: none;
+}
+
+.v2 .about-portrait-frame::after {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 28px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.75), rgba(0,0,0,0.06));
+  z-index: 0;
+  pointer-events: none;
+}
+
+.v2 .about-portrait-frame img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 26px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.14);
+  filter: saturate(0) contrast(1.03) brightness(0.99);
+  -webkit-mask-image: radial-gradient(ellipse 92% 92% at 50% 46%, #000 72%, rgba(0,0,0,0.85) 86%, transparent 100%);
+  mask-image: radial-gradient(ellipse 92% 92% at 50% 46%, #000 72%, rgba(0,0,0,0.85) 86%, transparent 100%);
+}
+
+.v2 .about-portrait-caption {
+  margin-top: 14px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #5c5c60;
+  text-align: center;
+}
+
+.v2 .about-story .prose {
+  max-width: 62ch;
+}
+
+.v2 .about-story-title {
+  margin: 10px 0 24px;
+}
+
+.v2 .about-story .prose .eyebrow,
+.v2 .home-about .about-copy .eyebrow {
+  margin-bottom: 0;
+}
+
+.v2 .home-about {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.v2 .home-about > .wrap {
+  position: relative;
+  z-index: 2;
+}
+
+.v2 .home-about-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.v2 .home-about-bg img {
+  position: absolute;
+  right: -4%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: min(36vw, 460px);
+  height: auto;
+  border-radius: 30px;
+  filter: blur(12px) saturate(0) brightness(1.02);
+  opacity: 0.12;
+  -webkit-mask-image: radial-gradient(ellipse 80% 80% at 50% 45%, #000 45%, transparent 100%);
+  mask-image: radial-gradient(ellipse 80% 80% at 50% 45%, #000 45%, transparent 100%);
+}
+
+.v2 .home-about-layout {
+  align-items: center;
+}
+
+.v2 .home-about-layout .about-portrait {
+  max-width: 400px;
+}
+
+@media (max-width: 980px) {
+  .v2 .about-layout {
+    grid-template-columns: minmax(240px, 340px) minmax(0, 1fr);
+    gap: 32px;
+  }
+  .v2 .banner-bg img {
+    width: min(44vw, 380px);
+    opacity: 0.30;
+    right: -10px;
+  }
+}
+
+@media (max-width: 720px) {
+  .v2 .about-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .v2 .about-portrait {
+    max-width: 380px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  .v2 .banner-bg img {
+    width: min(68vw, 340px);
+    right: -24px;
+    top: 46%;
+    opacity: 0.24;
+    filter: blur(2px) saturate(0) brightness(0.70);
+  }
+  .v2 .about-banner::after {
+    background:
+      linear-gradient(180deg, rgba(11,11,12,0.56) 0%, rgba(11,11,12,0.78) 55%, rgba(11,11,12,0.92) 100%);
+  }
+  .v2 .home-about-bg img {
+    width: min(72vw, 340px);
+    right: -18%;
+    opacity: 0.08;
+    filter: blur(12px) saturate(0);
+  }
+}
+
 /* Phones: keep the glass look with solid translucent fills (no per-frame blur) */
 @media (max-width: 620px) {
   :root { --glass-dark: rgba(22, 23, 24, .78); }
