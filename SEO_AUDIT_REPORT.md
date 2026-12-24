@@ -42,7 +42,7 @@ Taken only from existing project files (`PLAN.txt`, `index.html`, `README.md`, `
 - Education: United City School System (Grade 8, D-13 Islamabad); IMCB G-9/4 matriculation, FBISE, 975/1100; first-year ICS at KIPS College G-9, Islamabad (current); BS Software Engineering at FAST University is a **future goal**, not a completed qualification
 - Web skills: HTML, CSS, JavaScript, responsive layouts, UI design, web animations, distinctive web design
 - AI/creative: AI tools and agents, AI image creation, cinematic/realistic visual experiments; tools used include Claude, Copilot, ChatGPT, Qwen, Gemini, Manus
-- Verified profiles: GitHub `tahaamindev`, LinkedIn `m-taha-amin`, Instagram `m.tahaamin`, TikTok `@tahaamin504`, Facebook `M-Taha-Amin/61593492703992`, WhatsApp `wa.me/923139427015`
+- Verified profiles: GitHub `tahaamindev`, LinkedIn `m-taha-amin`, Instagram `m.tahaamin`, TikTok `@tahaamin504`, Facebook `M-Taha-Amin/61593492703992`, WhatsApp `wa.me/923255581504`
 - Real project previews: AIMZ, T-Attendie, JK Collection, Music, Toolify, WP Designer Lab, Tersynex Agency
 
 No award, employment, client, testimonial, qualification or achievement was invented. No foreign identity or contact detail was introduced. A repository-wide search found **zero** references to any other person's identity.

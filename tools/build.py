@@ -4,7 +4,7 @@ import json, html, pathlib, datetime
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = "https://www.tahaamin.org/"
-WA = "https://wa.me/923139427015"
+WA = "https://wa.me/923255581504"
 TODAY = datetime.date.today().isoformat()
 E = html.escape
 HERO = (ROOT / "tools" / "hero.html").read_text(encoding="utf-8")
